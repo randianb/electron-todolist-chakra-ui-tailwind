@@ -1,0 +1,27 @@
+Initializing...
+
+
+ ██████╗ ██████╗██████╗ ███╗   ███╗
+██╔════╝██╔════╝██╔══██╗████╗ ████║
+██║     ██║     ██████╔╝██╔████╔██║
+╚██████╗╚██████╗██║     ██║ ╚═╝ ██║
+ ╚═════╝ ╚═════╝╚═╝     ╚═╝     ╚═╝
+┌─────────────────────────────────┐
+│ Claude Code Project Management  │
+│ by https://x.com/aroussi        │
+└─────────────────────────────────┘
+https://github.com/automazeio/ccpm
+
+
+🚀 Initializing Claude Code PM System
+======================================
+
+🔍 Checking dependencies...
+  ✅ GitHub CLI (gh) installed
+
+🔐 Checking GitHub authentication...
+  ⚠️ GitHub not authenticated
+  Running: gh auth login
+
+! First copy your one-time code: AA23-2B38
+Open this URL to continue in your web browser: https://github.com/login/device
