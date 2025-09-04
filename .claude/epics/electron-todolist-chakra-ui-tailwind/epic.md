@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-03T10:13:29Z
 progress: 0%
 prd: .claude/prds/electron-todolist-chakra-ui-tailwind.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/randianb/electron-todolist-chakra-ui-tailwind/issues/1
 ---
 
 # Epic: electron-todolist-chakra-ui-tailwind
